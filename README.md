@@ -63,7 +63,7 @@ sudo su
 
 2. Clone the app
 ```jsx
-git clone https://github.com/amigo-nishant/getting-started.git
+git clone https://github.com/shubhamdixit765/docker-nodejs-deployment-on-aws-ec2.git
 ```
 
 3. Change the directory
