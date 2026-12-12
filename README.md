@@ -81,3 +81,14 @@ node src/index.js
 ```jsx
 http://public-ip-ec2:3000/
 ```
+
+### LAB 2: Update Docker Application
+
+- Updated the Todo app's empty-state message in `src/static/js/app.js`.
+- Rebuilt the Docker image using `docker build -t getting-started .`.
+- Encountered a port conflict because the old container was using port `3000`.
+- Stopped and removed the old container using `docker stop` and `docker rm`.
+- Started the updated container using `docker run -dp 3000:3000 getting-started`.
+- Verified the updated application in the browser.
+
+**Key Learnings:** Docker image rebuilding, container lifecycle management, port mapping, and troubleshooting port conflicts.
